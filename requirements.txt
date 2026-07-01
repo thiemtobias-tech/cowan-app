@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pandas
+streamlit
+ccxt
+requests
+yfinance
